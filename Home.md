@@ -1,4 +1,4 @@
-#Welcome to the BlackJack wiki!
+# Welcome to the BlackJack wiki!
 
 ## BlackJack
 simple card game project (inQool)
