@@ -5,6 +5,7 @@ simple card game project (inQool)
 
 ### About
 Multiplayer is available (not limited)
+Dealer is bot.
 
 Available moves:  
 - Hit & Stand - simplified together
