@@ -4,7 +4,8 @@
 simple card game project (inQool)
 
 ### About
-Multiplayer is available (not limited),
+Multiplayer is available (not limited)
+
 Available moves:  
 - Hit & Stand - simplified together
 - Surrender
