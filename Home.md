@@ -1,10 +1,10 @@
-# Welcome to the BlackJack wiki!
+# Welcome to the BlackJack
 
 ## BlackJack
 simple card game project (inQool)
 
 ### About
-+ Multiplayer
+Multiplayer is available (not limited),
 Available moves:  
 - Hit & Stand - simplified together
 - Surrender
